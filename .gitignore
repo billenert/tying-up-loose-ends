@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+.cache/
+.mplconfig/
+prediction.png
+frames/
+cache/
+outputs/
+runs/
+*.pt
+!weights/local_vit_pairs.pt
+research_runs/
